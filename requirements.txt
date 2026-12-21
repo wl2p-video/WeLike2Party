@@ -1,0 +1,9 @@
+# Install PyTorch first, matching your CUDA version: https://pytorch.org/get-started/locally/
+# Tested with torch 2.7.0 (CUDA 12.8) and Python 3.11.
+diffsynth==2.0.14
+einops
+imageio
+imageio-ffmpeg
+numpy
+pillow
+safetensors
