@@ -1,41 +1,37 @@
-<div align="center">
-
-# WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation
-
-*Animate the people in a single photo with the motion of a driving video. Every person follows the right dancer, with no pose estimator and no per-person masks.*
-
-</div>
-
 <p align="center">
-  <img src="assets/teaser.png" width="90%">
+  <a href="https://wl2p-video.github.io/"><img src="assets/wordmark.png" width="385" alt="WeLike2Party!"></a>
+  <br>
+  <strong>In-Context Motion Transfer for Multi-Human Image Animation</strong>
+  <br>
+  <strong>ICLR 2027</strong>
 </p>
 
-<div align="center">
+<p align="center">
+  <a href="https://wl2p-video.github.io/"><strong>Project page</strong></a> &nbsp;·&nbsp; <a href="https://arxiv.org/abs/2609.36937"><strong>Paper</strong></a> &nbsp;·&nbsp; <a href="https://huggingface.co/wl2p-video/WeLike2Party"><strong>Model weights</strong></a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/wl2p-video/MotionTwin"><strong>MotionTwin dataset</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://wl2p-video.github.io/#results"><img src="assets/transfer.webp" width="100%" alt="Five people in the reference image follow the dance in the driving video. The generated result is on the right."></a>
+</p>
+
+<p align="center">
 <a href="https://scholar.google.com/citations?user=gA4sNvcAAAAJ&hl=en">Sangeyl Lee</a><sup>1</sup>,
 <a href="https://www.seunghyunshin.com/index.html">Seunghyun Shin</a><sup>2</sup>,
 <a href="https://shoxedqbbb.github.io/">Seungho Park</a><sup>1</sup>,
 <a href="https://vvsjeon.github.io/">Wooseok Jeon</a><sup>1</sup>,
 <a href="https://sites.google.com/site/hgjeoncv/team">Hae-Gon Jeon</a><sup>1&dagger;</sup>
-
 <br>
 <sup>1</sup>Department of Artificial Intelligence, Yonsei University
 <sup>2</sup>AI Graduate School, GIST
 <br>
 <sup>&dagger;</sup>Corresponding author
-
-ICLR 2027
-
-  <a href='https://wl2p-video.github.io/'><img src='https://img.shields.io/badge/Project-Page-Green'></a>&nbsp;
-  <a href='https://arxiv.org/abs/2609.36937'><img src='https://img.shields.io/badge/arXiv-2609.36937-b31b1b.svg'></a>&nbsp;
-  <a href='https://huggingface.co/wl2p-video/WeLike2Party'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow'></a>&nbsp;
-  <a href='https://huggingface.co/datasets/wl2p-video/MotionTwin'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-MotionTwin-blue'></a>
-</div>
+</p>
 
 ---
 
 ## 📢 News
 
-- **[2026-12]** Our paper is accepted at **ICLR 2027**.
+- **[2026-12]** Our paper was accepted at **ICLR 2027**.
 - **[2026-12]** Inference code, the checkpoint, and the **MotionTwin** dataset are released.
 
 ---
@@ -43,6 +39,13 @@ ICLR 2027
 ## 🔍 Overview
 
 **WeLike2Party!** (WL2P) animates the people of a reference image using the motion of a driving video. When two dancers cross paths, the model has to keep each person's appearance attached to the right movement. It learns this correspondence from pairs of videos that share the same motion and camera path.
+
+<details>
+<summary>More motion transfer examples from the paper</summary>
+<p align="center">
+  <img src="assets/teaser.png" width="100%" alt="WeLike2Party! examples with different numbers of people">
+</p>
+</details>
 
 **Key contributions**
 
@@ -54,7 +57,7 @@ ICLR 2027
 Built on top of [Wan2.1-I2V-14B-480P](https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P).
 
 <p align="center">
-  <img src="assets/framework.png" width="90%">
+  <img src="assets/framework.png" width="100%" alt="WeLike2Party! training and inference architecture">
 </p>
 
 At every denoising step the DiT sees one token sequence:
@@ -182,6 +185,10 @@ The results on the project page use 81-frame driving clips at 16 fps. They were 
 ---
 
 ## 🎬 MotionTwin Dataset
+
+<p align="center">
+  <a href="https://wl2p-video.github.io/#dataset"><img src="assets/twins.webp" width="100%" alt="Two groups of four dancers perform the same motion under the same camera trajectory."></a>
+</p>
 
 We release **MotionTwin**, the synthetic training set of WeLike2Party, on [Hugging Face](https://huggingface.co/datasets/wl2p-video/MotionTwin): 14,427 pairs (28,854 videos) at 1920×1080. The two videos of a pair show different people performing the same motion under the same camera path.
 
