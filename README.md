@@ -35,6 +35,7 @@ ICLR 2027
 
 ## 📢 News
 
+- **[2026-12]** Our paper is accepted at **ICLR 2027**.
 - **[2026-12]** Inference code, the checkpoint, and the **MotionTwin** dataset are released.
 
 ---
